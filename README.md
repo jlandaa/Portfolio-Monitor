@@ -41,13 +41,18 @@ El workflow `keep_awake.yml` orquesta el ciclo completo cada 4 horas (`0 */4 * *
 📦 Portfolio-Monitor
  ┣ 📂 .github
  ┃ ┣ 📂 workflows
- ┃ ┃ ┗ 📜 keep_awake.yml     # Orquestador programado cada 4h y commit condicional
- ┃ ┗ 📜 dependabot.yml       # Actualización mensual agrupada de GitHub Actions
- ┣ 📜 keep_awake.py          # Automatización Headless con Selenium para Streamlit Cloud
- ┣ 📜 check_ci_status.py     # Auditoría vía GitHub REST API y generador autónomo de SVG
- ┣ 📜 requirements.txt       # Dependencias del entorno (selenium)
- ┣ 📜 uptime.json / .svg     # Estado de disponibilidad de las apps de Streamlit
- ┣ 📜 ci_status.json / .svg  # Estado consolidado de los 4 workflows de CI (Ruff & Pytest)
- ┣ 📜 etl_status.json / .svg # Estado independiente del pipeline ETL de Frávega
- ┗ 📜 README.md              # Documentación técnica
+ ┃ ┃ ┣ 📜 keep_awake.yml      # Orquestador programado cada 4h y commit condicional
+ ┃ ┃ ┗ 📜 test.yml            # Validación de sintaxis y dependencias en CI
+ ┃ ┗ 📜 dependabot.yml        # Actualización mensual agrupada de GitHub Actions
+ ┣ 📜 keep_awake.py           # Automatización Headless con Selenium para Streamlit Cloud
+ ┣ 📜 check_ci_status.py      # Auditoría vía GitHub REST API y generador autónomo de SVG
+ ┣ 📜 requirements.txt        # Dependencias del entorno (selenium)
+ ┣ 📜 uptime.json / .svg      # Estado de disponibilidad de las apps de Streamlit
+ ┣ 📜 ci_status.json / .svg   # Estado consolidado de los 4 workflows de CI (Ruff & Pytest)
+ ┣ 📜 etl_status.json / .svg  # Estado independiente del pipeline ETL de Frávega
+ ┗ 📜 README.md               # Documentación técnica
  ```
+
+ 👨‍💻 **Juan Manuel Landa** — *Computer Engineer | Data & Analytics Engineer (BI & AI)*
+
+🔗 [LinkedIn](https://www.linkedin.com/in/juan-manuel-landa/) • 🌐 [Portfolio](https://juan-manuel-landa.netlify.app/) • ✉️ [Contacto](mailto:juanmanuel93@duck.com)
