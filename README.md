@@ -51,8 +51,10 @@ El workflow `keep_awake.yml` orquesta el ciclo completo cada 4 horas (`0 */4 * *
  ┣ 📜 ci_status.json / .svg   # Estado consolidado de los 4 workflows de CI (Ruff & Pytest)
  ┣ 📜 etl_status.json / .svg  # Estado independiente del pipeline ETL de Frávega
  ┗ 📜 README.md               # Documentación técnica
- ```
+```
 
- 👨‍💻 **Juan Manuel Landa** — *Computer Engineer | Data & Analytics Engineer (BI & AI)*
+---
+
+👨‍💻 **Juan Manuel Landa** — *Computer Engineer | Data & Analytics Engineer (BI & AI)*
 
 🔗 [LinkedIn](https://www.linkedin.com/in/juan-manuel-landa/) • 🌐 [Portfolio](https://juan-manuel-landa.netlify.app/) • ✉️ [Contacto](mailto:juanmanuel93@duck.com)
