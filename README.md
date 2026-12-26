@@ -25,6 +25,7 @@ El workflow `keep_awake.yml` orquesta el ciclo completo cada 4 horas (`0 */4 * *
 2. **Auditoría de Pipelines (`check_ci_status.py`):** Utiliza únicamente la librería estándar de Python (`urllib`, `json`, `xml.sax.saxutils`) y `GITHUB_TOKEN` para consultar la última ejecución completada en `main` de los 4 workflows de CI y del ETL programado.
 3. **Generación Autónoma de Badges SVG:** Renderiza `uptime.svg`, `ci_status.svg` y `etl_status.svg` en estilo `flat-square` (`#1E293B`), junto a sus respectivos `.json`, logrando carga instantánea en el [perfil principal](https://github.com/jlandaa) sin pasar por proxies de terceros.
 4. **Commit Condicional (`github-actions[bot]`):** Compara cambios con `git diff --cached --quiet` y realiza `commit` + `push` únicamente si algún estado cambió realmente, manteniendo limpio el historial del repositorio.
+5. **Mantenimiento Automatizado (`dependabot.yml`):** **Dependabot** audita mensualmente las versiones de GitHub Actions y agrupa las actualizaciones en un único Pull Request validado antes del merge.
 
 ## 📡 Ecosistema Monitoreado
 
@@ -38,12 +39,15 @@ El workflow `keep_awake.yml` orquesta el ciclo completo cada 4 horas (`0 */4 * *
 
 ```text
 📦 Portfolio-Monitor
- ┣ 📂 .github/workflows
- ┃ ┗ 📜 keep_awake.yml     # Orquestador programado cada 4h y commit condicional
- ┣ 📜 keep_awake.py        # Automatización Headless con Selenium para Streamlit Cloud
- ┣ 📜 check_ci_status.py   # Auditoría vía GitHub REST API y generador autónomo de SVG
- ┣ 📜 requirements.txt     # Dependencias del entorno (selenium)
- ┣ 📜 uptime.json / .svg   # Estado de disponibilidad de las apps de Streamlit
- ┣ 📜 ci_status.json / .svg # Estado consolidado de los 4 workflows de CI (Ruff & Pytest)
+ ┣ 📂 .github
+ ┃ ┣ 📂 workflows
+ ┃ ┃ ┗ 📜 keep_awake.yml     # Orquestador programado cada 4h y commit condicional
+ ┃ ┗ 📜 dependabot.yml       # Actualización mensual agrupada de GitHub Actions
+ ┣ 📜 keep_awake.py          # Automatización Headless con Selenium para Streamlit Cloud
+ ┣ 📜 check_ci_status.py     # Auditoría vía GitHub REST API y generador autónomo de SVG
+ ┣ 📜 requirements.txt       # Dependencias del entorno (selenium)
+ ┣ 📜 uptime.json / .svg     # Estado de disponibilidad de las apps de Streamlit
+ ┣ 📜 ci_status.json / .svg  # Estado consolidado de los 4 workflows de CI (Ruff & Pytest)
  ┣ 📜 etl_status.json / .svg # Estado independiente del pipeline ETL de Frávega
- ┗ 📜 README.md            # Documentación técnica
+ ┗ 📜 README.md              # Documentación técnica
+ ```
