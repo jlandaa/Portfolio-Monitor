@@ -23,15 +23,16 @@ ETL_SVG = Path("etl_status.svg")
 
 COLOR_MAP = {
     "brightgreen": "#4c1",
+    "success": "#4c1",
     "green": "#97ca00",
     "yellowgreen": "#a4a61d",
     "yellow": "#dfb317",
     "orange": "#fe7d37",
     "red": "#e05d44",
+    "critical": "#e05d44",
     "blue": "#007ec6",
     "lightgrey": "#9f9f9f",
 }
-
 
 def consultar_ultimo_estado(owner: str, repo: str, workflow: str, token: str | None) -> bool:
     """Consulta la última ejecución completada en main y devuelve True si cerró en success."""
