@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://github.com/jlandaa/Portfolio-Monitor/actions/workflows/keep_awake.yml"><img src="./uptime.svg" alt="Streamlit Apps Status" /></a>
-  <a href="https://github.com/jlandaa/Retail-Price-Scraper/actions/workflows/etl_fravega.yml"><img src="./etl_status.svg" alt="ETL Frávega Status" /></a>
+  <a href="https://github.com/jlandaa/Retail-Price-Scraper/actions/workflows/etl_fravega.yml"><img src="https://raw.githubusercontent.com/jlandaa/Portfolio-Monitor/main/etl_status.svg?v=2" alt="Retail ETL Status" /></a>
   <a href="https://github.com/jlandaa/Portfolio-Monitor/actions"><img src="./ci_status.svg" alt="CI Quality Status" /></a>
 </p>
 
