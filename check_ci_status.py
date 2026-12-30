@@ -83,10 +83,10 @@ def construir_payload_ci(aprobados: int, total: int) -> dict[str, object]:
 
 
 def construir_payload_etl(ok: bool) -> dict[str, object]:
-    """Construye el estado independiente del pipeline ETL de Frávega."""
+    """Construye el estado independiente del pipeline ETL de Retail."""
     return {
         "schemaVersion": 1,
-        "label": "ETL FRÁVEGA",
+        "label": "RETAIL ETL",
         "message": "PASSING" if ok else "FAILING",
         "color": "brightgreen" if ok else "red",
     }
